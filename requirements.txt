@@ -1,0 +1,8 @@
+pandas>=2.2,<4
+sqlalchemy>=2,<3
+langchain-community>=0.3,<1
+langchain-core>=0.3,<2
+langchain-groq>=0.2,<2
+plotly>=5,<7
+streamlit>=1.40,<2
+requests>=2.32,<3
